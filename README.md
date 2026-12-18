@@ -73,4 +73,4 @@ Veri setinin artırılmış alt kümesi aynı fotoğrafların dönüştürülmü
 ## Geliştiriciler
 
 - Rabia Yazıcı – 230206022
-- Defne
+- Defne Uyar – 230206051
